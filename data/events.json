@@ -1,0 +1,158 @@
+{
+  "mode": "demo",
+  "asOf": "2026-12-01T16:00:00+00:00",
+  "locations": {
+    "London": [
+      -0.13,
+      51.5
+    ],
+    "Lisbon": [
+      -9.1,
+      38.7
+    ],
+    "Madrid": [
+      -3.7,
+      40.4
+    ],
+    "Paris": [
+      2.35,
+      48.9
+    ],
+    "Tokyo": [
+      139.7,
+      35.7
+    ],
+    "Singapore": [
+      103.8,
+      1.3
+    ],
+    "Lagos": [
+      3.4,
+      6.5
+    ],
+    "New York": [
+      -74,
+      40.7
+    ],
+    "England": [
+      -1.5,
+      52.5
+    ],
+    "United States": [
+      -98,
+      39
+    ]
+  },
+  "events": [
+    {
+      "id": "demo-1",
+      "category": "Intrusion",
+      "title": "Repeated SSH logins",
+      "description": "Fictional observation for the demo: repeated ssh logins.",
+      "severity": "standard",
+      "time": "2026-12-01T14:00:00+00:00",
+      "origin": "Lisbon",
+      "destination": "London"
+    },
+    {
+      "id": "demo-2",
+      "category": "Disruption",
+      "title": "Traffic surge",
+      "description": "Fictional observation for the demo: traffic surge.",
+      "severity": "standard",
+      "time": "2026-12-01T15:00:00+00:00",
+      "origin": "Madrid",
+      "destination": "Paris"
+    },
+    {
+      "id": "demo-3",
+      "category": "Malware",
+      "title": "Ransomware alert",
+      "description": "Fictional observation for the demo: ransomware alert.",
+      "severity": "standard",
+      "time": "2026-12-01T15:30:00+00:00",
+      "origin": null,
+      "destination": "Lagos"
+    },
+    {
+      "id": "demo-4",
+      "category": "Intrusion",
+      "title": "Port scan",
+      "description": "Fictional observation for the demo: port scan.",
+      "severity": "standard",
+      "time": "2026-12-01T16:00:06+00:00",
+      "origin": "Tokyo",
+      "destination": "Singapore"
+    },
+    {
+      "id": "demo-5",
+      "category": "Data exposure",
+      "title": "Possible data disclosure",
+      "description": "Fictional observation for the demo: possible data disclosure.",
+      "severity": "standard",
+      "time": "2026-12-01T16:00:17+00:00",
+      "origin": null,
+      "destination": null
+    },
+    {
+      "id": "demo-6",
+      "category": "Disruption",
+      "title": "Service interruption",
+      "description": "Fictional observation for the demo: service interruption.",
+      "severity": "major",
+      "time": "2026-12-01T16:00:32+00:00",
+      "origin": "New York",
+      "destination": "Madrid"
+    },
+    {
+      "id": "demo-7",
+      "category": "Malware",
+      "title": "Suspicious executable",
+      "description": "Fictional observation for the demo: suspicious executable.",
+      "severity": "standard",
+      "time": "2026-11-30T22:00:00+00:00",
+      "origin": null,
+      "destination": "London"
+    },
+    {
+      "id": "demo-8",
+      "category": "Intrusion",
+      "title": "Unusual login",
+      "description": "Fictional observation for the demo: unusual login.",
+      "severity": "standard",
+      "time": "2026-11-28T08:00:00+00:00",
+      "origin": null,
+      "destination": "Tokyo"
+    },
+    {
+      "id": "demo-9",
+      "category": "Data exposure",
+      "title": "Exposed records",
+      "description": "Fictional observation for the demo: exposed records.",
+      "severity": "standard",
+      "time": "2026-11-15T00:00:00+00:00",
+      "origin": null,
+      "destination": "Madrid"
+    },
+    {
+      "id": "demo-10",
+      "category": "Disruption",
+      "title": "Network outage",
+      "description": "Fictional observation for the demo: network outage.",
+      "severity": "standard",
+      "time": "2026-08-27T20:00:00+00:00",
+      "origin": null,
+      "destination": "Singapore"
+    },
+    {
+      "id": "demo-11",
+      "category": "Malware",
+      "title": "Ransomware alert",
+      "description": "Fictional observation for the demo: ransomware alert.",
+      "severity": "standard",
+      "time": "2026-03-05T20:00:00+00:00",
+      "origin": null,
+      "destination": "Paris"
+    }
+  ]
+}

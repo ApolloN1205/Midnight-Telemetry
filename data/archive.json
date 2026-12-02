@@ -1,0 +1,38 @@
+[
+  {
+    "id": "archive-0",
+    "title": "WannaCry affects NHS services",
+    "category": "Malware",
+    "time": "2017-05-12",
+    "destination": "England",
+    "origin": null,
+    "severity": "major",
+    "description": "WannaCry disrupted NHS services in England. The marker represents the affected region.",
+    "publisher": "National Audit Office",
+    "url": "https://www.nao.org.uk/wp-content/uploads/2017/10/Investigation-WannaCry-cyber-attack-and-the-NHS-Summary.pdf"
+  },
+  {
+    "id": "archive-1",
+    "title": "Equifax discloses data breach",
+    "category": "Data exposure",
+    "time": "2017-09-07",
+    "destination": "United States",
+    "origin": null,
+    "severity": "major",
+    "description": "Equifax disclosed a breach that exposed personal information. This date marks the public disclosure.",
+    "publisher": "Federal Trade Commission",
+    "url": "https://www.ftc.gov/system/files/documents/cases/172_3203_equifax_complaint_7-22-19.pdf"
+  },
+  {
+    "id": "archive-2",
+    "title": "Colonial Pipeline ransomware case",
+    "category": "Malware",
+    "time": "2021-06-07",
+    "destination": "United States",
+    "origin": null,
+    "severity": "major",
+    "description": "The US Department of Justice announced recovery of part of the ransom after the disruption to Colonial Pipeline. This is the announcement date.",
+    "publisher": "US Department of Justice",
+    "url": "https://www.justice.gov/archives/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside"
+  }
+]
